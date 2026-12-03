@@ -132,7 +132,7 @@ let s, c, row;
 // "What if you owned the Brooklyn Bridge and charged every person a toll?
 //  That was the pitch. And people bought it."
 // ================================================================
-s = scene(0, 6.00, { cap: true, whoosh: false, push: 1.06 });
+s = scene(0.0, 6.1, { cap: true, whoosh: false, push: 1.06 });
 addStageLighting(s, 'normal');
 c = el('div', 'center', null, s, 'gap:28px;justify-content:center');
 
@@ -145,20 +145,20 @@ item(c, `
     <div style="font-size:30px;color:#C8A96E;font-weight:700">And charged everyone a toll?</div>
   </div>
 `, { t: 0.3, type: 'zoom', d: 0.55, sfx: 'boom' });
-punch(0.4);
+punch(0.41);
 
 // ================================================================
 // SCENE 2: PARKER INTRO (6.00s -> 17.00s)
 // "Meet George C. Parker — the most brazen con artist in American history."
 // ================================================================
-s = scene(6.00, 17.00, { cap: true, push: 1.04 });
+s = scene(6.1, 12.7, { cap: true, push: 1.04 });
 addStageLighting(s, 'normal');
 c = el('div', 'center', null, s, 'gap:26px;justify-content:center');
 
-item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🎩 THE MASTERMIND</span>`, { t: 6.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🎩 THE MASTERMIND</span>`, { t: 6.22, type: 'down', sfx: 'tick' });
 
 row = el('div', 'row', null, c, 'gap:36px;align-items:center;width:860px');
-item(row, stickActor('tophat', 200, 280, '#FFFFFF', '#E5B842'), { t: 6.9, type: 'rise', d: 0.5, sfx: 'whoosh' });
+item(row, stickActor('tophat', 200, 280, '#FFFFFF', '#E5B842'), { t: 6.64, type: 'rise', d: 0.5, sfx: 'whoosh' });
 item(row, `
   <div class="card-3d" style="flex:1;padding:32px 28px;text-align:left;border-color:rgba(200,169,110,0.6)">
     <div style="font-size:24px;color:#94A3B8;font-weight:700;letter-spacing:2px">GEORGE C. PARKER</div>
@@ -168,29 +168,29 @@ item(row, `
       <span style="font-size:20px;color:#FF5A5A;font-weight:800">CONNED HUNDREDS OF PEOPLE</span>
     </div>
   </div>
-`, { t: 8.2, type: 'pop', d: 0.5, sfx: 'pop' });
+`, { t: 7.42, type: 'pop', d: 0.5, sfx: 'pop' });
 
 // ================================================================
 // SCENE 3: THE TARGET (17.00s -> 29.00s)
 // "Parker approached newly arrived immigrants near the Brooklyn Bridge.
 //  He posed as the official owner — a city developer with government ties."
 // ================================================================
-s = scene(17.00, 29.00, { cap: true, push: 1.04 });
+s = scene(12.7, 20.6, { cap: true, push: 1.04 });
 addStageLighting(s, 'normal');
 c = el('div', 'center', null, s, 'gap:24px;justify-content:center');
 
-item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🚢 THE TARGETS</span>`, { t: 17.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🚢 THE TARGETS</span>`, { t: 12.83, type: 'down', sfx: 'tick' });
 
 item(c, `
   <div style="font-size:50px;font-weight:900;color:#FFF;text-align:center">
     NEWLY ARRIVED<br><span class="text-sepia">IMMIGRANTS</span>
   </div>
-`, { t: 18.0, type: 'rise', d: 0.45 });
+`, { t: 13.36, type: 'rise', d: 0.45 });
 
 row = el('div', 'row', null, c, 'gap:28px;width:860px;justify-content:center;align-items:center');
-item(row, stickActor('immigrant', 175, 255, '#FFFFFF', '#FFD255'), { t: 19.5, type: 'rise', d: 0.4, sfx: 'pop' });
-item(row, stickActor('tophat', 185, 265, '#FFFFFF', '#E5B842'), { t: 20.2, type: 'rise', d: 0.4, sfx: 'pop' });
-item(row, stickActor('immigrant', 175, 255, '#FFFFFF', '#94A3B8'), { t: 20.9, type: 'rise', d: 0.4, sfx: 'pop' });
+item(row, stickActor('immigrant', 175, 255, '#FFFFFF', '#FFD255'), { t: 14.35, type: 'rise', d: 0.4, sfx: 'pop' });
+item(row, stickActor('tophat', 185, 265, '#FFFFFF', '#E5B842'), { t: 14.81, type: 'rise', d: 0.4, sfx: 'pop' });
+item(row, stickActor('immigrant', 175, 255, '#FFFFFF', '#94A3B8'), { t: 15.27, type: 'rise', d: 0.4, sfx: 'pop' });
 
 item(c, `
   <div class="card-3d" style="width:840px;padding:22px 30px;display:flex;align-items:center;gap:16px;background:rgba(200,169,110,0.1);border-color:rgba(200,169,110,0.5)">
@@ -200,25 +200,25 @@ item(c, `
       <div style="font-size:20px;color:#94A3B8;margin-top:4px">"City developer with government ties"</div>
     </div>
   </div>
-`, { t: 24.0, type: 'zoom', d: 0.45, sfx: 'whoosh' });
+`, { t: 17.31, type: 'zoom', d: 0.45, sfx: 'whoosh' });
 
 // ================================================================
 // SCENE 4: THE FAKE DEED (29.00s -> 41.00s)
 // "He had forged deeds. Stamped legal documents. Official-looking certificates
 //  of ownership. And a smooth, confident voice."
 // ================================================================
-s = scene(29.00, 41.00, { cap: true, push: 1.05 });
+s = scene(20.6, 32.2, { cap: true, push: 1.05 });
 addStageLighting(s, 'crisis');
 c = el('div', 'center', null, s, 'gap:26px;justify-content:center');
 
-item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">📜 THE FORGERY</span>`, { t: 29.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">📜 THE FORGERY</span>`, { t: 20.79, type: 'down', sfx: 'tick' });
 
 item(c, `
   <div style="font-size:52px;font-weight:900;color:#FFF;text-align:center">
     <span class="text-danger">FORGED</span> DEEDS<br>FAKE CERTIFICATES
   </div>
-`, { t: 30.2, type: 'rise', d: 0.45, sfx: 'boom' });
-punch(30.5);
+`, { t: 21.76, type: 'rise', d: 0.45, sfx: 'boom' });
+punch(22.05);
 
 row = el('div', 'row', null, c, 'gap:20px;width:860px;justify-content:center');
 
@@ -228,7 +228,7 @@ item(row, `
     <div style="font-size:28px;font-weight:900;color:#FF5A5A;margin:8px 0">FORGED DEED</div>
     <div style="font-size:18px;color:#94A3B8">Official ownership<br>document — FAKE</div>
   </div>
-`, { t: 32.5, type: 'pop', d: 0.4, sfx: 'pop' });
+`, { t: 23.98, type: 'pop', d: 0.4, sfx: 'pop' });
 
 item(row, `
   <div class="card-3d" style="flex:1;padding:28px 20px;text-align:center;border-color:rgba(255,69,58,0.55)">
@@ -236,7 +236,7 @@ item(row, `
     <div style="font-size:28px;font-weight:900;color:#FF5A5A;margin:8px 0">GOV. STAMP</div>
     <div style="font-size:18px;color:#94A3B8">Looked completely<br>legitimate</div>
   </div>
-`, { t: 34.0, type: 'pop', d: 0.4, sfx: 'pop' });
+`, { t: 25.43, type: 'pop', d: 0.4, sfx: 'pop' });
 
 item(row, `
   <div class="card-3d" style="flex:1;padding:28px 20px;text-align:center;border-color:rgba(255,69,58,0.55)">
@@ -244,18 +244,18 @@ item(row, `
     <div style="font-size:28px;font-weight:900;color:#FF5A5A;margin:8px 0">FALSE TRUST</div>
     <div style="font-size:18px;color:#94A3B8">Smooth voice,<br>confident pitch</div>
   </div>
-`, { t: 35.5, type: 'pop', d: 0.4, sfx: 'pop' });
+`, { t: 26.88, type: 'pop', d: 0.4, sfx: 'pop' });
 
 // ================================================================
 // SCENE 5: THE SALE — PRICE RANGE (41.00s -> 52.00s)
 // "The price? Anywhere from fifty dollars to several thousand.
 //  A fortune for most immigrants. And they paid. Dozens of them did."
 // ================================================================
-s = scene(41.00, 52.00, { cap: true, push: 1.04 });
+s = scene(32.2, 40.3, { cap: true, push: 1.04 });
 addStageLighting(s, 'crisis');
 c = el('div', 'center', null, s, 'gap:26px;justify-content:center');
 
-item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">💰 THE PRICE TAG</span>`, { t: 41.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">💰 THE PRICE TAG</span>`, { t: 32.35, type: 'down', sfx: 'tick' });
 
 item(c, `
   <div class="card-3d" style="width:860px;padding:40px 36px;text-align:center;border-color:rgba(255,69,58,0.55)">
@@ -263,8 +263,8 @@ item(c, `
     <div class="kinetic-big text-gold" style="font-size:110px;margin:8px 0">\$50</div>
     <div style="font-size:30px;color:#94A3B8">up to <span class="text-danger" style="font-size:40px;font-weight:900">\$1,000s</span> per sale</div>
   </div>
-`, { t: 42.2, type: 'zoom', d: 0.55, sfx: 'boom' });
-punch(42.5);
+`, { t: 33.08, type: 'zoom', d: 0.55, sfx: 'boom' });
+punch(33.3);
 
 item(c, `
   <div style="display:flex;gap:18px;align-items:center;justify-content:center">
@@ -273,29 +273,29 @@ item(c, `
       <div style="font-size:28px;color:#FFF;font-weight:700">of real people paid</div>
     </div>
   </div>
-`, { t: 47.0, type: 'rise', d: 0.5 });
+`, { t: 36.62, type: 'rise', d: 0.5 });
 
 // ================================================================
 // SCENE 6: THE PUNCHLINE — TOLL BOOTH CHAOS (52.00s -> 63.50s)
 // "The scam only unraveled when buyers showed up with lumber and tools
 //  ready to install their toll booths. NYPD arrived to find..."
 // ================================================================
-s = scene(52.00, 63.50, { cap: true, push: 1.04 });
+s = scene(40.3, 56.9, { cap: true, push: 1.04 });
 addStageLighting(s, 'crisis');
 c = el('div', 'center', null, s, 'gap:24px;justify-content:center');
 
-item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">🔨 THE UNRAVELING</span>`, { t: 52.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-red" style="font-size:26px;padding:8px 34px">🔨 THE UNRAVELING</span>`, { t: 40.59, type: 'down', sfx: 'tick' });
 
 item(c, `
   <div style="font-size:52px;font-weight:900;color:#FFF;text-align:center">
     VICTIMS SHOWED UP<br>TO <span class="text-danger">BUILD TOLL BOOTHS</span>
   </div>
-`, { t: 53.2, type: 'rise', d: 0.5, sfx: 'boom' });
-punch(53.5);
+`, { t: 42.03, type: 'rise', d: 0.5, sfx: 'boom' });
+punch(42.47);
 
 row = el('div', 'row', null, c, 'gap:24px;width:860px;align-items:flex-end;justify-content:center');
-item(row, stickActor('worker', 175, 255, '#FFD255', '#FFD255'), { t: 55.0, type: 'rise', d: 0.4, sfx: 'pop' });
-item(row, stickActor('worker', 175, 255, '#38BDF8', '#38BDF8'), { t: 55.6, type: 'rise', d: 0.4, sfx: 'pop' });
+item(row, stickActor('worker', 175, 255, '#FFD255', '#FFD255'), { t: 44.63, type: 'rise', d: 0.4, sfx: 'pop' });
+item(row, stickActor('worker', 175, 255, '#38BDF8', '#38BDF8'), { t: 45.5, type: 'rise', d: 0.4, sfx: 'pop' });
 
 item(c, `
   <div class="card-3d" style="width:840px;padding:22px 30px;display:flex;align-items:center;gap:18px;background:rgba(255,69,58,0.14);border-color:#FF453A">
@@ -305,24 +305,24 @@ item(c, `
       <div style="font-size:20px;color:#FFF;margin-top:4px">Ordinary people trying to barricade the bridge with lumber!</div>
     </div>
   </div>
-`, { t: 58.5, type: 'zoom', d: 0.5, sfx: 'whoosh' });
+`, { t: 49.68, type: 'zoom', d: 0.5, sfx: 'whoosh' });
 
 // ================================================================
 // SCENE 7: THE SCALE — OTHER LANDMARKS (63.50s -> 73.00s)
 // "But Parker didn't stop at the Brooklyn Bridge. He also sold Madison Square
 //  Garden. The Metropolitan Museum of Art. And Grant's Tomb."
 // ================================================================
-s = scene(63.50, 73.00, { cap: true, push: 1.04 });
+s = scene(56.9, 65.0, { cap: true, push: 1.04 });
 addStageLighting(s, 'normal');
 c = el('div', 'center', null, s, 'gap:22px;justify-content:center');
 
-item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🏛️ THE FULL PORTFOLIO</span>`, { t: 63.7, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-sepia" style="font-size:26px;padding:8px 34px">🏛️ THE FULL PORTFOLIO</span>`, { t: 57.07, type: 'down', sfx: 'tick' });
 
 item(c, `
   <div style="font-size:40px;font-weight:900;color:#FFF;text-align:center">
     HE SOLD <span class="text-danger">THEM ALL</span>
   </div>
-`, { t: 64.5, type: 'rise', d: 0.4 });
+`, { t: 57.75, type: 'rise', d: 0.4 });
 
 const landmarkGrid = el('div', 'row', null, c, 'gap:16px;width:860px;justify-content:center');
 
@@ -332,7 +332,7 @@ item(landmarkGrid, `
     <div style="font-size:22px;font-weight:900;color:#FFD255;margin:8px 0">Brooklyn<br>Bridge</div>
     <div class="badge-red" style="padding:4px 10px;border-radius:8px;font-size:16px">SOLD ×dozens</div>
   </div>
-`, { t: 65.5, type: 'pop', d: 0.35, sfx: 'pop' });
+`, { t: 58.61, type: 'pop', d: 0.35, sfx: 'pop' });
 
 item(landmarkGrid, `
   <div class="card-3d" style="flex:1;padding:24px 16px;text-align:center;border-color:rgba(200,169,110,0.5)">
@@ -340,7 +340,7 @@ item(landmarkGrid, `
     <div style="font-size:22px;font-weight:900;color:#FFD255;margin:8px 0">Madison<br>Square Garden</div>
     <div class="badge-red" style="padding:4px 10px;border-radius:8px;font-size:16px">SOLD</div>
   </div>
-`, { t: 66.5, type: 'pop', d: 0.35, sfx: 'pop' });
+`, { t: 59.46, type: 'pop', d: 0.35, sfx: 'pop' });
 
 item(landmarkGrid, `
   <div class="card-3d" style="flex:1;padding:24px 16px;text-align:center;border-color:rgba(200,169,110,0.5)">
@@ -348,7 +348,7 @@ item(landmarkGrid, `
     <div style="font-size:22px;font-weight:900;color:#FFD255;margin:8px 0">Metropolitan<br>Museum</div>
     <div class="badge-red" style="padding:4px 10px;border-radius:8px;font-size:16px">SOLD</div>
   </div>
-`, { t: 67.5, type: 'pop', d: 0.35, sfx: 'pop' });
+`, { t: 60.31, type: 'pop', d: 0.35, sfx: 'pop' });
 
 item(landmarkGrid, `
   <div class="card-3d" style="flex:1;padding:24px 16px;text-align:center;border-color:rgba(200,169,110,0.5)">
@@ -356,7 +356,7 @@ item(landmarkGrid, `
     <div style="font-size:22px;font-weight:900;color:#FFD255;margin:8px 0">Grant's<br>Tomb</div>
     <div class="badge-red" style="padding:4px 10px;border-radius:8px;font-size:16px">SOLD</div>
   </div>
-`, { t: 68.5, type: 'pop', d: 0.35, sfx: 'pop' });
+`, { t: 61.16, type: 'pop', d: 0.35, sfx: 'pop' });
 
 // ================================================================
 // SCENE 8: LEGACY — SING SING + IDIOM (73.00s -> 84.00s)
@@ -365,26 +365,26 @@ item(landmarkGrid, `
 //  'If you believe that, I have a bridge to sell you.'
 //  Greed makes even the smartest people miss the most obvious lies."
 // ================================================================
-s = scene(73.00, 84.00, { cap: true, push: 1.05 });
+s = scene(65.0, 84.0, { cap: true, push: 1.05 });
 addStageLighting(s, 'triumph');
 c = el('div', 'center', null, s, 'gap:26px;justify-content:center');
 
-item(c, `<span class="pill badge-gold" style="font-size:26px;padding:8px 34px">⚖️ SING SING PRISON — FOR LIFE</span>`, { t: 73.2, type: 'down', sfx: 'tick' });
+item(c, `<span class="pill badge-gold" style="font-size:26px;padding:8px 34px">⚖️ SING SING PRISON — FOR LIFE</span>`, { t: 65.35, type: 'down', sfx: 'tick' });
 
 row = el('div', 'row', null, c, 'gap:36px;align-items:center;width:860px');
-item(row, stickActor('prisoner', 185, 265, '#94A3B8', '#94A3B8'), { t: 74.0, type: 'rise', d: 0.45, sfx: 'boom' });
+item(row, stickActor('prisoner', 185, 265, '#94A3B8', '#94A3B8'), { t: 66.73, type: 'rise', d: 0.45, sfx: 'boom' });
 item(row, `
   <div class="card-3d" style="flex:1;padding:28px 24px;text-align:left;border-color:rgba(229,184,66,0.55)">
     <div style="font-size:22px;color:#94A3B8;letter-spacing:2px">HIS LEGACY</div>
     <div style="font-size:30px;font-weight:900;color:#FFD255;margin:10px 0;line-height:1.3;font-style:italic">"If you believe that, I have a bridge to sell you."</div>
     <div style="font-size:20px;color:#FFF;margin-top:8px">— Classic American idiom born from Parker's cons</div>
   </div>
-`, { t: 75.5, type: 'pop', d: 0.5, sfx: 'ding' });
+`, { t: 69.32, type: 'pop', d: 0.5, sfx: 'ding' });
 
 item(c, `
   <div class="card-3d" style="width:860px;padding:30px 36px;text-align:center;border-color:rgba(229,184,66,0.65);background:rgba(229,184,66,0.08)">
     <div class="kinetic-sub text-gold">THE TAKEAWAY</div>
     <div style="font-size:46px;font-weight:900;color:#FFF;margin:10px 0;line-height:1.2">GREED MAKES EVEN<br>THE <span class="text-danger">SMARTEST PEOPLE</span><br>MISS THE OBVIOUS</div>
   </div>
-`, { t: 79.0, type: 'zoom', d: 0.55, sfx: 'whoosh' });
-punch(79.5);
+`, { t: 75.36, type: 'zoom', d: 0.55, sfx: 'whoosh' });
+punch(76.23);
